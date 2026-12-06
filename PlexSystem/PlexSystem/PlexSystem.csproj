@@ -7,4 +7,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Google.Apis.Auth" Version="1.79.0" />
+    <PackageReference Include="Google.Apis.Gmail.v1" Version="1.78.0.4327" />
+  </ItemGroup>
+
 </Project>
